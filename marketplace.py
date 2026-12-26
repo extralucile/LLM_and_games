@@ -83,7 +83,10 @@ class Buyer(CustomerAgent):
 def marketplace_buyer(cfg, products, decide, output):
     customer, profiles = load_profiles(products)
     options = {"reasoning_effort": cfg["effort"]} if cfg["effort"] not in (None, "none") else {}
-    config = BaseLLMConfig(provider=cfg["provider"], model=cfg["id"], temperature=None,
+    protocol_provider = cfg["provider"]
+    if cfg["provider"] in ("yandex", "deepseek", "dashscope"):
+        protocol_provider = "openai"  # Только формат Marketplace. Адрес API выбирает providers.py.
+    config = BaseLLMConfig(provider=protocol_provider, model=cfg["id"], temperature=None,
                            max_tokens=cfg["max_tokens"], **options)
     databases = output / "sqlite"
     databases.mkdir(exist_ok=True)

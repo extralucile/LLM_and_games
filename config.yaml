@@ -16,6 +16,10 @@ plans:
 # trials — число испытаний на каждое k. k включает оригинал.
 # shuffle меняет очередность испытаний, но не расположение карточек в них.
 models:
+  qwen_yc: {provider: yandex, id: qwen4-35b-a3b, max_tokens: 8192}
+  deepseek_yc: {provider: yandex, id: deepseek-v4.1-flash, max_tokens: 8192}
+  qwen_ali: {provider: dashscope, id: qwen4-35b-a3b, max_tokens: 8192}
+  deepseek_api: {provider: deepseek, id: deepseek-flash, max_tokens: 8192}
   mini:   {provider: openai,    id: gpt-4.1-mini,       max_tokens: 2000, reasoning: false}
   astra:  {provider: openai,    id: gpt-6.3-astra,      max_tokens: 8192}
   claude: {provider: anthropic, id: claude-sonnet-5-6, max_tokens: 8192}

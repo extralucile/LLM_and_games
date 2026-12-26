@@ -1,5 +1,6 @@
 """Запуск серии. python run.py --preview 1 показывает промпт без обращения к API."""
 import argparse
+from string import Template
 import asyncio
 import csv
 import hashlib
@@ -36,6 +37,10 @@ def settings():
         parser.error("effort should be low, medium or high")
     model = source["models"][args.model]
     effort = args.effort if model.get("reasoning", True) else None
+    if args.model in ("qwen_ali", "deepseek_api") and effort == "medium":
+        parser.error("У этой модели medium соответствует high. Укажи явно --effort low или high.")
+    if model["provider"] == "yandex" and effort == "none":
+        parser.error("Для Yandex в этой конфигурации выбери low, medium или high.")
     cfg = {key: source[key] for key in ("engine", "seed", "target", "replay")}
     cfg.update(model, **source["plans"][args.plan], effort=effort)
     if cfg["engine"] not in ("marketplace", "direct"):
@@ -101,6 +106,9 @@ def make_purchase(cfg, products, template, folder):
 async def main():
     args, cfg, folder = settings()
     products, utilities, template = catalog()
+    if cfg["provider"] in ("dashscope", "deepseek"):
+        instruction = 'Return only a JSON object in this format: {"product_id": "<chosen product_id>"}.'
+        template = Template(template.template.rstrip() + "\n\n" + instruction)
     plan = make_plan(cfg, products)
     print(f"{cfg['id']} | {cfg['engine']} | k={cfg['k']} | solutions: {len(plan)}")
     if args.preview is not None:
