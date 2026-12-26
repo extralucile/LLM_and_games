@@ -1,0 +1,8 @@
+{
+  "total_requests": 7215,
+  "total_retries": 0,
+  "fatal_errors": 147,
+  "successful_requests": 7068,
+  "retries_by_status": {},
+  "retries_by_exception": {}
+}

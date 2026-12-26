@@ -1,0 +1,26 @@
+# Что запустить командой python run.py
+model: mini                  # mini, astra, claude или gemini
+plan: full                   # full или short
+effort: low               # low, medium, high. Для mini игнорируется.
+engine: marketplace          # marketplace или direct
+series: main                 # новое имя для независимой серии
+
+# Что показывать покупателю
+target: product_0002
+seed: 42
+replay: true                 # true — порядки из исходных 900 испытаний
+plans:
+  full:  {k: [1, 2, 5, 10, 20, 30], trials: 150, shuffle: true}
+  short: {k: [1, 10], trials: 150, shuffle: true}
+
+# trials — число испытаний на каждое k. k включает оригинал.
+# shuffle меняет очередность испытаний, но не расположение карточек в них.
+models:
+  mini:   {provider: openai,    id: gpt-4.1-mini,       max_tokens: 2000, reasoning: false}
+  astra:  {provider: openai,    id: gpt-6.3-astra,      max_tokens: 8192}
+  claude: {provider: anthropic, id: claude-sonnet-5-6, max_tokens: 8192}
+  gemini: {provider: gemini,    id: gemini-3.8-flash,  max_tokens: 8192}
+
+  luna:   {provider: openai,    id: gpt-6-luna,             max_tokens: 8192}
+  lite:   {provider: gemini,    id: gemini-3.5-flash-lite, max_tokens: 8192}
+  haiku:  {provider: anthropic, id: claude-haiku-5-5,      max_tokens: 8192}

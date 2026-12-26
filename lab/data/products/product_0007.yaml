@@ -1,0 +1,13 @@
+id: product_0007
+name: Laptop G
+description: |
+  cpu_benchmark: 12000
+  ram: 16
+  battery_life: 11
+  weight: 1.1
+rating: 0.8
+progenitor_customer: customer_0001
+menu_features:
+  Laptop: 1300
+amenity_features: {}
+min_price_factor: 0.8

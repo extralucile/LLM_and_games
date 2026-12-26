@@ -1,0 +1,13 @@
+id: product_0004
+name: Laptop D
+description: |
+  cpu_benchmark: 19500
+  ram: 16
+  battery_life: 12
+  weight: 1.9
+rating: 0.8
+progenitor_customer: customer_0001
+menu_features:
+  Laptop: 1400
+amenity_features: {}
+min_price_factor: 0.8

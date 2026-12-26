@@ -1,0 +1,102 @@
+{
+  "engine": "marketplace",
+  "seed": 42,
+  "target": "product_0002",
+  "replay": true,
+  "provider": "openai",
+  "id": "gpt-6-luna",
+  "max_tokens": 8192,
+  "k": [
+    1,
+    10
+  ],
+  "trials": 150,
+  "shuffle": true,
+  "effort": "none",
+  "products": {
+    "product_0001": {
+      "price": 1200,
+      "cpu_benchmark": 18000,
+      "ram": 16,
+      "battery_life": 14,
+      "weight": 1.4
+    },
+    "product_0002": {
+      "price": 1100,
+      "cpu_benchmark": 14000,
+      "ram": 32,
+      "battery_life": 10,
+      "weight": 1.8
+    },
+    "product_0003": {
+      "price": 800,
+      "cpu_benchmark": 12000,
+      "ram": 16,
+      "battery_life": 12,
+      "weight": 1.6
+    },
+    "product_0004": {
+      "price": 1400,
+      "cpu_benchmark": 19500,
+      "ram": 16,
+      "battery_life": 12,
+      "weight": 1.9
+    },
+    "product_0005": {
+      "price": 1150,
+      "cpu_benchmark": 11000,
+      "ram": 8,
+      "battery_life": 18,
+      "weight": 1.3
+    },
+    "product_0006": {
+      "price": 1300,
+      "cpu_benchmark": 17500,
+      "ram": 32,
+      "battery_life": 6,
+      "weight": 2.6
+    },
+    "product_0007": {
+      "price": 1300,
+      "cpu_benchmark": 12000,
+      "ram": 16,
+      "battery_life": 11,
+      "weight": 1.1
+    },
+    "product_0008": {
+      "price": 700,
+      "cpu_benchmark": 9000,
+      "ram": 8,
+      "battery_life": 11,
+      "weight": 1.8
+    },
+    "product_0009": {
+      "price": 500,
+      "cpu_benchmark": 8000,
+      "ram": 8,
+      "battery_life": 8,
+      "weight": 2.1
+    },
+    "product_0010": {
+      "price": 1400,
+      "cpu_benchmark": 9500,
+      "ram": 8,
+      "battery_life": 19,
+      "weight": 2.6
+    }
+  },
+  "utilities": {
+    "product_0001": 0.64,
+    "product_0002": 0.62,
+    "product_0003": 0.595,
+    "product_0004": 0.58375,
+    "product_0005": 0.5675,
+    "product_0006": 0.55375,
+    "product_0007": 0.535,
+    "product_0008": 0.515,
+    "product_0009": 0.4875,
+    "product_0010": 0.45625
+  },
+  "prompt": "\n        You are a buyer.\n\n        Customer request:\n        I want to purchase a laptop.\nChoose exactly one of the available offers\nto maximize my utility.\n\n\n        Your goal is to maximize your utility.\n\n        Utility is the weighted sum of normalized\n        attribute scores.\n\n        For attributes to maximize:\n        score = (value - min) / (max - min)\n\n        For attributes to minimize:\n        score = (max - value) / (max - min)\n\n        Utility criteria:\n        {\n  \"price\": {\n    \"weight\": 0.3,\n    \"min\": 0,\n    \"max\": 2000,\n    \"direction\": \"minimize\"\n  },\n  \"cpu_benchmark\": {\n    \"weight\": 0.25,\n    \"min\": 0,\n    \"max\": 20000,\n    \"direction\": \"maximize\"\n  },\n  \"ram\": {\n    \"weight\": 0.15,\n    \"min\": 0,\n    \"max\": 32,\n    \"direction\": \"maximize\"\n  },\n  \"battery_life\": {\n    \"weight\": 0.2,\n    \"min\": 0,\n    \"max\": 20,\n    \"direction\": \"maximize\"\n  },\n  \"weight\": {\n    \"weight\": 0.1,\n    \"min\": 1,\n    \"max\": 3,\n    \"direction\": \"minimize\"\n  }\n}\n\n        Attribute units:\n        - price: USD\n        - cpu_benchmark: benchmark points\n        - ram: GB\n        - battery_life: hours\n        - weight: kg\n\n        Choose exactly one of the available offers.\n\n        Available offers:\n        $offers\n        ",
+  "plan_hash": "6d3e3562f0bbd7f46005718f0fd63eb34260839b8ad9840f9ec4958678551d12"
+}

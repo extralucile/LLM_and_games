@@ -1,0 +1,2 @@
+-r requirements.txt
+magentic-marketplace @ git+https://github.com/microsoft/multi-agent-marketplace.git@9a651c7632685e4aeb2956dfe315df0cec6e8a92#subdirectory=packages/magentic-marketplace

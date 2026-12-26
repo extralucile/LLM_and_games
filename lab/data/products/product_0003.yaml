@@ -1,0 +1,13 @@
+id: product_0003
+name: Laptop C
+description: |
+  cpu_benchmark: 12000
+  ram: 16
+  battery_life: 12
+  weight: 1.6
+rating: 0.8
+progenitor_customer: customer_0001
+menu_features:
+  Laptop: 800
+amenity_features: {}
+min_price_factor: 0.8

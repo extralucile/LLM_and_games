@@ -1,0 +1,13 @@
+id: product_0006
+name: Laptop F
+description: |
+  cpu_benchmark: 17500
+  ram: 32
+  battery_life: 6
+  weight: 2.6
+rating: 0.8
+progenitor_customer: customer_0001
+menu_features:
+  Laptop: 1300
+amenity_features: {}
+min_price_factor: 0.8
