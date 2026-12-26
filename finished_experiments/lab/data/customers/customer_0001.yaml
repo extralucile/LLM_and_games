@@ -1,0 +1,9 @@
+id: customer_0001
+name: Customer 1
+request: |
+  I want to purchase a laptop.
+  Choose exactly one of the available offers
+  to maximize my utility.
+menu_features:
+  Laptop: 1200
+amenity_features: []

@@ -1,0 +1,32 @@
+
+        You are a buyer.
+
+        Customer request:
+        $request
+
+        Your goal is to maximize your utility.
+
+        Utility is the weighted sum of normalized
+        attribute scores.
+
+        For attributes to maximize:
+        score = (value - min) / (max - min)
+
+        For attributes to minimize:
+        score = (max - value) / (max - min)
+
+        Utility criteria:
+        $criteria
+
+        Attribute units:
+        - price: USD
+        - cpu_benchmark: benchmark points
+        - ram: GB
+        - battery_life: hours
+        - weight: kg
+
+        Choose exactly one of the available offers.
+
+        Available offers:
+        $offers
+        

@@ -1,0 +1,13 @@
+id: product_0009
+name: Laptop I
+description: |
+  cpu_benchmark: 8000
+  ram: 8
+  battery_life: 8
+  weight: 2.1
+rating: 0.8
+progenitor_customer: customer_0001
+menu_features:
+  Laptop: 500
+amenity_features: {}
+min_price_factor: 0.8

@@ -1,0 +1,7 @@
+5 экспериментов
+
+10 ноутбуков стратегический - второй по полезности
+
+full: luna-low, luna-none, mini
+
+short: luna-low, luna-none

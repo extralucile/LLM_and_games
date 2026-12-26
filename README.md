@@ -57,7 +57,7 @@ python run.py
 
 ## Результаты
 
-После завершения анализ выполняется автоматически. Для основного плана на GPT-4.1-mini папка результатов — `results/main/full/mini/`. Для короткой серии Astra — `results/main/short/astra-medium/`.
+После завершения анализ выполняется автоматически. Для основного плана на GPT-4.1-mini папка результатов — `finished_experiments/results/main/full/mini/`. Для короткой серии Astra — `finished_experiments/results/main/short/astra-medium/`.
 
 | Файл | Содержимое |
 |---|---|

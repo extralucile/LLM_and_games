@@ -1,0 +1,13 @@
+id: product_0001
+name: Laptop A
+description: |
+  cpu_benchmark: 18000
+  ram: 16
+  battery_life: 14
+  weight: 1.4
+rating: 0.8
+progenitor_customer: customer_0001
+menu_features:
+  Laptop: 1200
+amenity_features: {}
+min_price_factor: 0.8

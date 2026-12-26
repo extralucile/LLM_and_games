@@ -1,0 +1,13 @@
+id: product_0010
+name: Laptop J
+description: |
+  cpu_benchmark: 9500
+  ram: 8
+  battery_life: 19
+  weight: 2.6
+rating: 0.8
+progenitor_customer: customer_0001
+menu_features:
+  Laptop: 1400
+amenity_features: {}
+min_price_factor: 0.8
