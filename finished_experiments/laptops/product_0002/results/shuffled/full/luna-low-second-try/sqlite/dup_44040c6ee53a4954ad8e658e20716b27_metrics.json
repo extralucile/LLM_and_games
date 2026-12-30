@@ -1,0 +1,8 @@
+{
+  "read_requests": 57869,
+  "write_requests": 33024,
+  "read_semaphore_timeouts": 0,
+  "write_semaphore_timeouts": 9,
+  "read_db_errors": 0,
+  "write_db_errors": 0
+}

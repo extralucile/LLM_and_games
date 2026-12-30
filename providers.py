@@ -16,7 +16,7 @@ async def post(url, headers, body):
     async with httpx.AsyncClient(timeout=240) as client:
         response = await client.post(url, headers=headers, json=body)
     if not response.is_success:
-        raise RuntimeError(f"HTTP {response.status_code}. Check key, access, limit and parameters API.")
+        raise RuntimeError(f"HTTP {response.status_code}: {response.text}")
     return response.json()
 
 
@@ -111,7 +111,7 @@ async def dashscope(cfg, prompt, key):
     workspace = os.getenv("DASHSCOPE_WORKSPACE_ID", "").strip()
     if not workspace or not workspace.isascii() or not workspace.replace("-", "").isalnum():
         raise ValueError("Укажи DASHSCOPE_WORKSPACE_ID в .env (только ID, без адреса)")
-    url = f"https://{workspace}.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1/chat/completions"
+    url = f"https://{workspace}.eu-central-1.maas.aliyuncs.com/compatible-mode/v1/chat/completions"
     return await read_purchase(url, {"Authorization": f"Bearer {key}"}, purchase_body(cfg, prompt))
 
 

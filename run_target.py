@@ -39,7 +39,7 @@ def settings(products):
         parser.error(f"Нет товара {target} в каталоге")
     cfg["target"] = target
 
-    # Одна серия для каждой цели, например shuffled_p06/full/luna-low.
+    # Одна серия для каждой цели, например shuffled/full/luna-low-second-try.
     suffix = f"_p{int(target.removeprefix('product_')):02d}"
     series = args.series if args.series.endswith(suffix) else args.series + suffix
     folder = ROOT / "results" / series / args.plan / folder.name

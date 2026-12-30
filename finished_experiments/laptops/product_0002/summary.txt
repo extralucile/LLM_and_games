@@ -2,6 +2,6 @@
 
 10 ноутбуков стратегический - второй по полезности, k = {1, 2, 5, 10, 20, 30}
 
-full: luna-low, luna-none, mini
+full: luna-low, luna-none, mini, sol-low, deepseek-flash-low
 
 short: luna-low, luna-none
